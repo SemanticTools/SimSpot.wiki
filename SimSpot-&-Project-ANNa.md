@@ -11,7 +11,7 @@ have neural networks as a control mechanism, but another learning control mechan
 
 * There is one search algoritm available to search the solution space. (the genetic algoritm)
 * There are several parameters and sub routings that can be set for the genetic algoritm. 
-*   (Genome bitlength, Genome Encoding, Evaluation function)
+**   (Genome bitlength, Genome Encoding, Evaluation function)
 * There is is one controler mechanism available to move the agents. (Neural Networks)
 * There are several parameters and sub routings that can be set for the Artificial Neural Network. 
 *   (Activation Function (9 available), Layers count, Node count)
