@@ -18,3 +18,5 @@ have neural networks as a control mechanism, but another learning control mechan
 * There is one simulation environment available.  (2d World Navigation)
 
 
+![](http://dustymurray.com/robots/prjanna/img/screenshot1.jpg)
+
