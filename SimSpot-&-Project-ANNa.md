@@ -1,7 +1,7 @@
 The SimSpot framework trains all kinds of solutions using the so called Genetic Algoritm.
 
 SimSpot is a generic framework for finding any kind of solution, by training a group of solution Agents iteratively.<br>
-[Project ANNa](http://dustymurray.com/robots/prjanna/index.php?_bs=prjanna) is currently the only solution implemented in SimSpot.<br>
+[Project ANNa](http://dustymurray.com/robots/prjanna/index.php) is currently the only solution implemented in SimSpot.<br>
 
 SimSpot is the framework, that was needed to implement Project ANNa. Project ANNa is a application which learns 2d agents
 to navigate a Maze. Project ANNa uses a genetic algorim, to train neural networks, that move simulated agents through a 2d world.
