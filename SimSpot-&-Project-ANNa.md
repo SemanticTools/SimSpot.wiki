@@ -16,6 +16,7 @@ have neural networks as a control mechanism, but another learning control mechan
 * There are several parameters and sub routings that can be set for the Artificial Neural Network. 
    (Activation Function (9 available), Layers count, Node count)
 * There is one simulation environment available.  (2d World Navigation)
+  You can create many environments in the 2d World to train your agents in.
 
 
 ![](http://dustymurray.com/robots/prjanna/img/screenshot1.jpg)
